@@ -2,6 +2,7 @@ import Link from "next/link";
 import StatusBadge from "./StatusBadge";
 import { catIcon } from "@/lib/constants";
 import { timeAgo } from "@/lib/util";
+// Consistency is the key to becoming a better developer.
 
 export default function ComplaintCard({ c, children }) {
   const photo = c.media && c.media.find((m) => m.type === "image");
